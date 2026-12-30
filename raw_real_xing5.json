@@ -277,9 +277,9 @@
     {
      "ms": 4265.200898997136,
      "rc": 0,
-     "out": "Fixed. The `add` function was using `-` instead of `+`, so now:\n\n```python\ndef add(a, b):\n    return a + b\n```\n\nRunning `python3 bug.py` prints **PASS** ✅\n",
+     "out": "Fixed. The `add` function was using `-` instead of `+`, so now:\n\n```python\ndef add(a, b):\n    return a + b\n```\n\nRunning `python3 bug.py` prints **PASS** \u2705\n",
      "ok": true,
-     "detail": "g `-` instead of `+`, so now:\n\n```python\ndef add(a, b):\n    return a + b\n```\n\nRunning `python3 bug.py` prints **PASS** ✅",
+     "detail": "g `-` instead of `+`, so now:\n\n```python\ndef add(a, b):\n    return a + b\n```\n\nRunning `python3 bug.py` prints **PASS** \u2705",
      "round": 2
     },
     {
@@ -369,9 +369,9 @@
     {
      "ms": 2872.5676460016984,
      "rc": 0,
-     "out": "Fixed. `add` was subtracting (`a - b`) instead of adding — changed to `a + b` in bug.py, and `python3 bug.py` now prints **PASS**.\n",
+     "out": "Fixed. `add` was subtracting (`a - b`) instead of adding \u2014 changed to `a + b` in bug.py, and `python3 bug.py` now prints **PASS**.\n",
      "ok": true,
-     "detail": "d` was subtracting (`a - b`) instead of adding — changed to `a + b` in bug.py, and `python3 bug.py` now prints **PASS**.",
+     "detail": "d` was subtracting (`a - b`) instead of adding \u2014 changed to `a + b` in bug.py, and `python3 bug.py` now prints **PASS**.",
      "round": 3
     },
     {
